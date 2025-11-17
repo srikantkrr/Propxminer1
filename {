@@ -1,0 +1,1 @@
+const AdminPanel: React.FC<AdminPanelProps> = ({ setCurrentScreen }) =

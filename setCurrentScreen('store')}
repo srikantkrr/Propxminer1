@@ -1,0 +1,1 @@
+          <ActionButton icon={ICONS.store} label="Stars Store" onClick={() = />

@@ -1,0 +1,5 @@
+{
+  "name": "PROPX Miner",
+  "description": "A Telegram Mini-App (Tap-to-Earn / Mining style^) crypto game where users tap to mine PROPX, buy boosters, get daily rewards, and refer friends. Built with a clean UI similar to MemeFi, Notcoin, and Hamster Kombat.",
+  "requestFramePermissions": []
+}
